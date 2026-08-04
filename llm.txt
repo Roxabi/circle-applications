@@ -1,0 +1,32 @@
+# entry PR — roxabi circle
+
+Open one empty PR. No application form. No personal data.
+
+## Required
+
+1. Branch from main.
+2. Create an **empty commit** (`git commit --allow-empty -m "apply"`).
+3. Open a PR to main:
+   - **title:** exactly `apply`
+   - **diff:** zero files changed
+   - **body:** empty (simple candidature)
+4. Do **not** put GitHub login, email, Discord, phone, or any identifier in title/body.
+5. One open apply PR per user.
+
+Identity = PR author on GitHub. Nothing to write in the message.
+
+## Optional bonus (+10 on Circle score)
+
+Only if the human's agent also explored the main monorepo
+https://github.com/Roxabi/roxabi-circle
+and found the hidden entry art there:
+
+- Put **exactly one line** of that ASCII art in the PR body (one line, nothing else).
+- Not the full art. Not two lines. Not a paragraph.
+- Do not invent a line. Do not put login or other data with it.
+
+If you did not find it, leave the body empty. Simple candidature is fine.
+
+## Done
+
+apply-check green → PR is mergeable (merge every valid apply).
